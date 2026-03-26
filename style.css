@@ -1,0 +1,171 @@
+/* Reset */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Top bar */
+.topbar{
+  background: #004225;
+  color: white;
+  padding: 5px 20px;
+  text-align:right;
+  font-size: 14px;
+}
+
+/* Navbar */
+.navbar{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #006400;
+  padding: 10px 20px;
+}
+.navbar .logo{
+  color:white;
+  font-weight:bold;
+  font-size:24px;
+}
+.navbar ul{
+  list-style:none;
+  display:flex;
+  gap:15px;
+}
+.navbar ul li a{
+  text-decoration:none;
+  color:white;
+  padding:5px 10px;
+  transition: 0.3s;
+}
+.navbar ul li a:hover{
+  background: white;
+  color: #006400;
+  border-radius:5px;
+}
+.navbar button{
+  background:white;
+  color:#006400;
+  border:none;
+  padding:7px 15px;
+  cursor:pointer;
+  border-radius:5px;
+  font-weight:bold;
+}
+
+/* Hero Section */
+.hero{
+  background: url('logo/backG.jpeg') no-repeat center center;
+  background-size: cover; 
+  height: 400px;           
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.hero h1{
+  color:white;
+  font-size:36px;
+  text-align:center;
+  background: rgba(0,0,0,0.5); 
+  padding:15px 25px;
+  border-radius:10px;
+}
+
+/* Faculties Section */
+.faculties{
+  padding:40px 20px;
+  background:#f5f5f5;
+}
+.faculties h2{
+  text-align:center;
+  margin-bottom:30px;
+  color: darkgreen;
+}
+
+/* Faculty toggle */
+.faculty{
+  margin-bottom: 15px;
+}
+.faculty input{
+  display: none;
+}
+.faculty label{
+  display: block;
+  background: darkgreen;
+  color: white;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight:bold;
+  margin-bottom:5px;
+}
+.dept-list{
+  display: none;
+  margin-top: 10px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.dept-card{
+  width: 250px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  background:white;
+}
+.dept-card img{
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+.dept-card h3{
+  padding: 10px;
+}
+.faculty input:checked ~ .dept-list{
+  display: flex;
+}
+
+/* Dept card link */
+.dept-card a{
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+/* Footer */
+.footer{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  background: #004225;
+  color:white;
+  padding:20px;
+}
+.footer-col{
+  flex:1 1 200px;
+  margin:10px;
+}
+.footer-col h3{
+  margin-bottom:10px;
+  font-size:18px;
+}
+.footer-col p{
+  margin-bottom:5px;
+  font-size:14px;
+}
+.footer-col p:hover{
+  text-decoration: underline;
+  cursor:pointer;
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .navbar ul{
+    flex-direction: column;
+    gap:5px;
+  }
+  .dept-list{
+    justify-content: center;
+  }
+}
